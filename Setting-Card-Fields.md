@@ -1,16 +1,16 @@
 ### Set Name On Card
 ```
-ChargeHive.setNameOnCard(e.target.value);
+ChargeHive.setNameOnCard('Joe Bloggs');
 ```
 
 ### Set Billing Address
 ```
 ChargeHive.setBillingAddress(
   {
-    address1: 'address1',
-    city: 'city',
-    county: 'state',
-    country: 'GB',
+    address1: 'my street',
+    city: 'my city',
+    county: 'my state',
+    country: 'US',
     postal: 'zip'
   }
 );
