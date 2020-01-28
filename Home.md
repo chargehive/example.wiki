@@ -1,1 +1,1 @@
-Welcome to the example wiki!
+# PaymentAuth <sup>by ChargeHive</sup>
