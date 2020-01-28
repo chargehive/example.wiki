@@ -1,3 +1,9 @@
+### Set Name On Card
+```
+ChargeHive.setNameOnCard(e.target.value);
+```
+
+### Set Billing Address
 ```
 ChargeHive.setBillingAddress(
   {
