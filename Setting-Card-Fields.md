@@ -3,6 +3,11 @@
 ChargeHive.setNameOnCard('Joe Bloggs');
 ```
 
+### Set Card Expiry
+```
+ChargeHive.setCardExpiry(12,21);
+```
+
 ### Set Billing Address
 ```
 ChargeHive.setBillingAddress(
