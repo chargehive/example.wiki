@@ -6,7 +6,7 @@ Eg. 1 USD = 100 cents
 ChargeHive.updateCharge({amount: 100, currency: 'USD'});
 ```
 
-Eg. 0.00000014 BTC = 14 satoshi
+Eg. 0.0000014 BTC = 140 satoshi
 ```
-ChargeHive.updateCharge({amount: 100, currency: 'USD'});
+ChargeHive.updateCharge({amount: 140, currency: 'BTC'});
 ```
