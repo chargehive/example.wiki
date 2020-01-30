@@ -1,5 +1,5 @@
 ## Set Amount To Charge
-Amount should be set in smallest denominator of that monetary unit.
+Amount should be set in the smallest denominator of the specified monetary unit.
 
 Eg. 1 USD = 100 cents
 ```
