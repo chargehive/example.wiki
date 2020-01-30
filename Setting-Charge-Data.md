@@ -1,4 +1,4 @@
-Set amount to charge
+## Set Amount To Charge
 ```
-        ChargeHive.updateCharge({amount: total, currency: CURRENCY});
+ChargeHive.updateCharge({amount: 1234, currency: 'USD'});
 ```
