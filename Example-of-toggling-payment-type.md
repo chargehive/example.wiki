@@ -38,7 +38,7 @@
 ### ChargeHive event handlers
 ```
 <script>
-  document.addEventListener(ChargeHive.events.ON_INIT, function (event)
+  ChargeHive.addEventListener(ChargeHive.events.ON_INIT, function (event)
   {
     document.querySelectorAll('[capability]').forEach(
       function (e)
@@ -50,7 +50,7 @@
       });
   });
 
-  document.addEventListener(ChargeHive.events.ON_METHOD_TYPE_CHANGE, function (event)
+  ChargeHive.addEventListener(ChargeHive.events.ON_METHOD_TYPE_CHANGE, function (event)
   {
     document.querySelector('input[name="methodType"][value="' + event.detail.type + '"]').checked = true;
     document.querySelectorAll('[capability].payment-fields-container').forEach(
