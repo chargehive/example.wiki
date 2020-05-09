@@ -50,24 +50,32 @@
       });
   });
 
+  document.addEventListener('change', function (e)
+  {
+    if(e.target.matches('[name="methodType"]'))
+    {
+      ChargeHive.setPaymentMethodType(e.target.value);
+    }
+  });
+
   ChargeHive.addEventListener(ChargeHive.events.ON_METHOD_TYPE_CHANGE, function (event)
   {
     document.querySelector('input[name="methodType"][value="' + event.detail.type + '"]').checked = true;
-    document.querySelectorAll('[capability].payment-fields-container').forEach(
+    document.querySelectorAll('.input-containers [capability]').forEach(
       function (e)
       {
+        console.log(e);
         if(e.getAttribute('capability') !== event.detail.type)
         {
           e.classList.remove('active');
         }
       });
-    const active = document.querySelector('[capability=' + event.detail.type + '].payment-fields-container');
+    const active = document.querySelector('.input-containers [capability=' + event.detail.type + ']');
     if(active)
     {
       active.classList.add('active');
     }
   });
-</script>
 ```
 
 ### Supporting CSS
@@ -78,7 +86,6 @@
 }
 
 .method-selectors [capability].available,
-.input-containers [capability].available,
 .input-containers [capability].active {
   display: block;
 }
