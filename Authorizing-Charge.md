@@ -14,6 +14,14 @@ ChargeHive.addEventListener(
 );
 
 ChargeHive.addEventListener(
+  ChargeHive.events.ON_DECLINED,
+  function (event)
+  {
+    console.info('ON_DECLINED', event.detail);
+  }
+);
+
+ChargeHive.addEventListener(
   ChargeHive.events.ON_ERROR,
   function (event)
   {
