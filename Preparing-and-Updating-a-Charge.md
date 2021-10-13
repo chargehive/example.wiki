@@ -15,7 +15,7 @@ Eg. 0.0000014 BTC = 140 satoshi
 ChargeHive.updateCharge({amount: 140, currency: 'BTC'});
 ```
 
-### Charge Configuration Object
+## Charge Configuration Object
 
 | Field | Default | Description |
 | --- | --- | --- | 
