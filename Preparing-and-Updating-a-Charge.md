@@ -1,6 +1,4 @@
-# Prepare a Charge
 `ChargeHive.prepareCharge(merchantReference, chargeConfigurationObject)`
-
 
 ## Update a Charge
 `ChargeHive.updateCharge(chargeConfigurationObject)`
